@@ -1,0 +1,190 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  padding-top: 2%;
+  padding-bottom: 2%;
+  padding-left: 10%;
+  padding-right: 10%;
+  background-image: linear-gradient(to bottom, #9ba9eb, #c3caea);
+  min-height: 100vh;
+}
+.appLogoImage {
+  width: 200px;
+  margin-bottom: 25px;
+}
+.addPasswordContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #5763a5;
+  border-radius: 6px;
+  width: 100%;
+  margin-bottom: 15px;
+}
+.addPassword-content-container {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  padding-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  background-color: #454f84;
+  margin-right: 20px;
+  width: 50%;
+  border-radius: 10px;
+  height: auto;
+}
+.heading {
+  color: #f8fafc;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+.inputFieldContainer {
+  background-color: #f8fafc;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px;
+}
+.websiteImage {
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+}
+.WebsiteField {
+  border: none;
+  border-left: 1.5px solid #b6c3ca;
+  padding-left: 6px;
+  width: 100%;
+  outline: none;
+  color: #64748b;
+  font-size: 15px;
+}
+.PasswordManagerImage {
+  width: 50%;
+  height: 450px;
+}
+.addButton {
+  background-color: #0b69ff;
+  color: #f8fafc;
+  width: 70px;
+  align-self: flex-end;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.displayPasswordContainer {
+  display: flex;
+  flex-direction: column;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  width: 100%;
+  background-color: #5763a5;
+  border-radius: 6px;
+  min-height: 500px;
+}
+.dpc-head-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 25px;
+  border-bottom: 2px solid #b6c3ca;
+}
+.passwordCount-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.yp-heading {
+  color: #f8fafc;
+  font-size: 24px;
+  margin-right: 6px;
+  margin-top: 0px;
+  font-weight: 600;
+  margin-bottom: 0px;
+}
+.countNum {
+  border: 1px solid #b6c3ca;
+  color: #f8fafc;
+  padding: 2px;
+  border-radius: 6px;
+}
+.count1 {
+  margin: 0px;
+  font-size: 12px;
+}
+.passwordSearch-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: #f8fafc;
+  border-radius: 3px;
+  width: 300px;
+}
+.searchImage {
+  width: 50px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+.searchInput {
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  border: none;
+  border-left: 1.5px solid #7f878b;
+  font-size: 15px;
+  color: #64748b;
+  width: 100%;
+  outline: none;
+}
+.checkBoxContainer {
+  align-self: flex-end;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.checkboxName {
+  color: #f8fafc;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.checkboxField {
+  height: 20px;
+  width: 20px;
+  margin-right: 10px;
+}
+.tailContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.nopasswordContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.nopasswordImage {
+  width: 400px;
+}
+.np-text {
+  color: #f8fafc;
+  font-size: 22px;
+}

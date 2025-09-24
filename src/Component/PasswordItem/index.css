@@ -1,0 +1,56 @@
+.li-container {
+  border: 1px solid #94a3b8;
+  border-radius: 5px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.firsrchar-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  background-color: #10b981;
+}
+.fc-text {
+  color: #f8fafc;
+  font-size: 15px;
+  font-weight: bold;
+}
+.li-detail-container {
+  display: flex;
+  flex-direction: column;
+  margin-right: 10px;
+}
+.li-web-text,
+.li-user-text,
+.li-password-text {
+  color: #f8fafc;
+  font-size: 13px;
+  margin-bottom: 1px;
+  font-weight: 600;
+}
+
+.deleteButton {
+  outline: none;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+.deleteImage {
+  width: 25px;
+  height: 25px;
+}
+.starImage {
+  width: 100px;
+  margin-top: 10px;
+}
